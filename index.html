@@ -410,6 +410,76 @@ tr[data-o3flash] td{animation:o3flash 2.6s ease-out}
 .o3-tip__close:hover{background:rgba(255,255,255,.12)}
 @keyframes o3tipin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.o3-tip{animation:none}}
+
+.o3-content--home [data-o3ai]{background:#e0edff!important;box-shadow:inset 0 0 0 2px #5dabff!important;color:#00254a!important;font-weight:600!important}
+.o3-content--home [data-o3ai]:hover{background:#d2e6ff!important}
+.o3-content--home [data-o3ai]:focus-visible{outline:2px solid #0077c5;outline-offset:2px}
+
+/* notes: the facts people should not miss */
+.o3-note{display:flex;gap:10px;align-items:flex-start;margin:10px 0 2px;padding:12px 14px;border-radius:8px;background:#eaf3ff;border-left:4px solid #0077c5;color:var(--color-text-primary,#393a3d)}
+.o3-note--success{background:#ebf6e8;border-left-color:#2ca01c}
+.o3-note__icon{flex:none;display:flex;margin-top:1px}
+.o3-note__body{display:flex;flex-direction:column;gap:2px;font:400 14px/1.45 var(--o3-font)}
+.o3-note__body strong{font-weight:600}
+.o3-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.o3-stat{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:8px;background:var(--color-container-background-secondary,#f4f5f8)}
+.o3-stat--hi{background:#e0edff;box-shadow:inset 0 0 0 2px #5dabff}
+.o3-stat__n{font:700 24px/1.2 var(--o3-font);color:var(--color-text-primary,#393a3d)}
+.o3-stat__l{font:400 13px/1.3 var(--o3-font);color:var(--color-text-secondary,#6b6c72)}
+.o3-next{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
+.o3-steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:s}
+.o3-steps li{counter-increment:s;display:flex;align-items:center;gap:10px;font:400 14px/1.4 var(--o3-font);color:var(--color-text-secondary,#6b6c72)}
+.o3-steps li::before{content:counter(s);flex:none;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:600 12px/1 var(--o3-font);background:#eceef1;color:#393a3d}
+.o3-steps li.is-done::before{content:'✓';background:#2ca01c;color:#fff}
+.o3-steps li.is-now{color:var(--color-text-primary,#393a3d);font-weight:600}
+.o3-steps li.is-now::before{background:#0077c5;color:#fff}
+.o3-steps li em{font-style:normal;font-weight:400;color:#0077c5;margin-left:4px}
+/* header: where you are */
+.o3-stage{flex:none;margin-left:12px;padding:2px 10px;border-radius:999px;background:#e0edff;color:#00254a;font:600 12px/20px var(--o3-font);white-space:nowrap}
+.omni-header--immersive .omni-header__right{gap:8px}
+/* overlays */
+.o3-panel-scrim{position:absolute;inset:0;z-index:80;background:rgba(0,0,0,.4);animation:omcfade .2s ease-out}
+.o3-panel{position:absolute;top:0;right:0;bottom:0;z-index:81;width:576px;max-width:100%;display:flex;flex-direction:column;background:#fff;box-shadow:-2px 0 12px rgba(0,0,0,.2);animation:o3slide .25s ease-out}
+@keyframes o3slide{from{transform:translateX(24px);opacity:.6}to{transform:none;opacity:1}}
+@keyframes omcfade{from{opacity:0}to{opacity:1}}
+.o3-panel__head{flex:none;height:60px;display:flex;align-items:center;justify-content:center;position:relative;background:#f4f5f8;border-bottom:1px solid #e3e5e8}
+.o3-panel__head h2{margin:0;font:500 18px/1.3 var(--o3-font);color:#393a3d}
+.o3-panel__x{position:absolute;right:12px;top:12px;width:36px;height:36px;border:0;border-radius:8px;background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#393a3d}
+.o3-panel__x:hover{background:rgba(0,0,0,.06)}
+.o3-panel__body{flex:1;min-height:0;overflow-y:auto;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
+.o3-panel__foot{flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-top:1px solid #e3e5e8;background:#f4f5f8}
+.o3-panel__sub{margin:6px 0 0;font:500 16px/1.3 var(--o3-font);color:#393a3d}
+.o3-panel__legal{margin:6px 0 0;font:400 12px/1.5 var(--o3-font);color:#6b6c72}
+.o3-applies{border:1px solid #d4d7dc;border-radius:8px;padding:12px 16px}
+.o3-applies__head{width:100%;display:flex;align-items:center;justify-content:space-between;padding:0;border:0;background:none;cursor:pointer;color:#393a3d}
+.o3-applies__label{font:600 15px/1.3 var(--o3-font)}
+.o3-applies__names{margin-top:6px;font:400 14px/1.5 var(--o3-font);color:#393a3d;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.o3-applies__more{padding:0 6px;border-radius:4px;background:#eceef1;font-size:12px}
+.o3-pms{display:flex;flex-direction:column;gap:12px}
+.o3-pm{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1px solid #d4d7dc;border-radius:8px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.o3-pm.is-on{border-color:#0077c5;box-shadow:inset 0 0 0 1px #0077c5}
+.o3-pm__logo{flex:none;min-width:44px;height:28px;padding:0 6px;box-sizing:border-box;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font:700 11px/1 var(--o3-font);border:1px solid #d4d7dc;color:#1a1f71}
+.o3-pm__logo--intuit{background:#00254a;color:#fff;border:0}
+.o3-pm__text{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;font:400 14px/1.45 var(--o3-font);color:#393a3d}
+.o3-pm__badge{align-self:flex-start;padding:2px 8px;border-radius:4px;background:#cfe6ff;font-size:12px}
+.o3-pm__title{font-weight:600}
+.o3-pm__exp{font-weight:400;color:#6b6c72}
+.o3-pm__meta{color:#6b6c72}
+.o3-pm__addr{display:flex;flex-direction:column;color:#6b6c72}
+.o3-pm__addr strong{color:#393a3d;font-weight:500}
+.o3-pm__edit{flex:none;width:32px;height:32px;border:0;border-radius:6px;background:transparent;cursor:pointer;color:#393a3d;display:inline-flex;align-items:center;justify-content:center}
+.o3-radio{flex:none;width:20px;height:20px;margin-top:2px;padding:0;border:2px solid #8d9096;border-radius:50%;background:#fff;cursor:pointer;position:relative}
+.o3-radio.is-on{border-color:#0077c5}
+.o3-radio.is-on::after{content:'';position:absolute;inset:3px;border-radius:50%;background:#0077c5}
+.o3-radios{display:flex;gap:24px}
+.o3-radiolabel{display:inline-flex;align-items:center;gap:8px;font:400 15px/1.3 var(--o3-font);color:#393a3d;cursor:pointer}
+.o3-form2{display:flex;flex-direction:column;gap:12px}
+.o3-fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.o3-fld__lbl{font:400 14px/1.3 var(--o3-font);color:#6b6c72}
+.o3-row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.o3-row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.o3-cardnum{position:relative}
+.o3-brand{position:absolute;right:10px;top:50%;transform:translateY(-50%);padding:2px 6px;border:1px solid #d4d7dc;border-radius:4px;font:700 11px/1.2 var(--o3-font);color:#1a1f71;background:#fff}
 </style>
 <style>html,body{margin:0;min-height:100%}
 body{background:#f4f5f8;font-family:"Avenir Next forINTUIT","Avenir Next",Avenir,system-ui,sans-serif;color:#393a3d;-webkit-font-smoothing:antialiased}
@@ -425,7 +495,7 @@ body{background:#f4f5f8;font-family:"Avenir Next forINTUIT","Avenir Next",Avenir
 .pt-card-desc{margin:0;font-size:16px;line-height:24px;color:#393a3d}
 .pt-card-tasks-label{margin:8px 0 0;font-size:14px;line-height:20px;font-weight:600;color:#6b6c72;text-transform:uppercase;letter-spacing:.02em}
 .pt-card-tasks{margin:0 0 16px;padding-left:20px;font-size:16px;line-height:24px;color:#393a3d;flex:1;display:flex;flex-direction:column;gap:6px}
-.pt-card-cta{align-self:flex-start}
+.pt-card-cta{align-self:flex-start;margin-top:auto;padding-top:8px}
 .pt-foot{margin:0;font-size:14px;line-height:20px;color:#6b6c72}
 @media (max-width:1000px){.pt-cards{grid-template-columns:minmax(0,1fr)}.pt-title{font-size:32px;line-height:40px}}
 .pt-stage{position:fixed;inset:0;overflow:hidden;background:#fff}
@@ -434,6 +504,10 @@ body{background:#f4f5f8;font-family:"Avenir Next forINTUIT","Avenir Next",Avenir
 .pt-restart{position:fixed;left:300px;top:8px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border:2px solid #fff;border-radius:999px;background:#ff6a00;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .pt-restart:hover{background:#e55f00}
 .pt-restart:focus-visible{outline:3px solid #0365ac;outline-offset:2px}
+
+.pt-card-task{display:flex;flex-direction:column;gap:8px}
+.pt-card-steps{margin:0;padding-left:20px;font-size:16px;line-height:24px;color:#393a3d;display:flex;flex-direction:column;gap:6px}
+.pt-card-title{min-height:64px}
 </style>
 </head>
 <body>
@@ -2771,11 +2845,6 @@ window.__FlowComponent = Component;</script>
   var SAMPLE_NEW = [["Larkspur Home Goods", "100 Market St, Oakland, CA 94607"], ["Marina Bay Cafe", "22 Elm Ave, Portland, OR 97205"], ["Northline Fitness", "480 Pine St, Seattle, WA 98101"], ["Orchard Lane Bakery", "9 Orchard Ln, Austin, TX 73301"], ["Pier Fish Market", "1 Main St, Boston, MA 02110"]];
   var sampleIds = (n) => Array.from({ length: n }, (_, i) => String(+SAMPLE_IDS[i % 5] + Math.floor(i / 5) * 100));
   var sampleNew = (n) => Array.from({ length: n }, (_, i) => ({ name: SAMPLE_NEW[i % 5][0] + (i >= 5 ? " " + (Math.floor(i / 5) + 1) : ""), addr: SAMPLE_NEW[i % 5][1] }));
-  var parseIdsCsv = (text) => Array.from(new Set(String(text).match(/\b\d{12}\b/g) || []));
-  var parseNewCsv = (text) => String(text).split(/\r?\n/).map((l) => l.trim()).filter(Boolean).filter((l, i) => !(i === 0 && /company name|street/i.test(l))).map((l) => {
-    const c = l.split(",").map((x) => x.trim());
-    return { name: c[0] || "", addr: [c[1], c[2], c[3] && c[4] ? c[3] + " " + c[4] : c[3]].filter(Boolean).join(", ") };
-  });
   var parseNameAddr = (raw) => {
     const s = String(raw || "").trim();
     if (!s) return { name: "", addr: "" };
@@ -2837,33 +2906,58 @@ window.__FlowComponent = Component;</script>
   var Img = ({ src, w, h, alt = "" }) => /* @__PURE__ */ React.createElement("img", { src, alt, width: w, height: h, style: { display: "block", flex: "none" } });
   var Mark = ({ size = 24 }) => /* @__PURE__ */ React.createElement("span", { className: "o3-mark", "aria-hidden": "true", style: { width: size, height: size, WebkitMask: "url(" + HDR[5] + ") center / contain no-repeat", mask: "url(" + HDR[5] + ") center / contain no-repeat" } });
   function CsvPicker({ kind, n, onData, note }) {
-    const ref = useRef(null);
-    const read = (file) => {
-      const rd = new FileReader();
-      rd.onload = () => onData(kind === "ids" ? parseIdsCsv(rd.result) : parseNewCsv(rd.result), file.name);
-      rd.readAsText(file);
-    };
-    return /* @__PURE__ */ React.createElement("div", { className: "o3-csv" }, /* @__PURE__ */ React.createElement(
-      "input",
-      {
-        ref,
-        type: "file",
-        accept: ".csv,text/csv",
-        "aria-label": "Upload CSV",
-        style: { position: "absolute", width: 1, height: 1, opacity: 0, overflow: "hidden", pointerEvents: "none" },
-        onChange: (e) => {
-          const f = e.target.files && e.target.files[0];
-          if (f) read(f);
-          e.target.value = "";
-        }
-      }
-    ), /* @__PURE__ */ React.createElement("div", { className: "o3-csv__row" }, /* @__PURE__ */ React.createElement(I.Button, { priority: "secondary", size: "small", onClick: () => ref.current && ref.current.click() }, "Upload CSV"), /* @__PURE__ */ React.createElement(I.Link, { href: "#template", type: "standalone", size: "B4", weight: "regular", onClick: (e) => {
+    return /* @__PURE__ */ React.createElement("div", { className: "o3-csv" }, /* @__PURE__ */ React.createElement("div", { className: "o3-csv__row" }, /* @__PURE__ */ React.createElement(I.Button, { priority: "secondary", size: "small", onClick: () => onData(kind === "ids" ? sampleIds(n) : sampleNew(n), (kind === "ids" ? "company-ids" : "new-entities") + ".csv") }, "Upload CSV"), /* @__PURE__ */ React.createElement(I.Link, { href: "#template", type: "standalone", size: "B4", weight: "regular", onClick: (e) => {
       e.preventDefault();
       downloadTemplate(kind);
-    } }, "Download template"), /* @__PURE__ */ React.createElement(I.Link, { href: "#sample", type: "standalone", size: "B4", weight: "regular", onClick: (e) => {
+    } }, "Download template")), note ? /* @__PURE__ */ React.createElement("div", { role: "status", className: "o3-csv__note" }, /* @__PURE__ */ React.createElement(I.B4, null, note)) : null);
+  }
+  function Note({ title, children, tone }) {
+    return /* @__PURE__ */ React.createElement("div", { className: "o3-note" + (tone ? " o3-note--" + tone : ""), role: "note" }, /* @__PURE__ */ React.createElement("span", { className: "o3-note__icon", "aria-hidden": "true" }, tone === "success" ? /* @__PURE__ */ React.createElement(I.SuccessBadgeIcon, null) : /* @__PURE__ */ React.createElement(I.InfoBadgeIcon, null)), /* @__PURE__ */ React.createElement("div", { className: "o3-note__body" }, title ? /* @__PURE__ */ React.createElement("strong", null, title) : null, /* @__PURE__ */ React.createElement("span", null, children)));
+  }
+  var PM_INITIAL = [
+    { id: "ibcc", kind: "card", brand: "intuit", title: "Intuit Business Credit Card", line: "Mastercard *4567", exp: "Expires 3/2035", badge: "Up to 5% cash back", label: "Mastercard ending 4567" },
+    { id: "visa", kind: "card", brand: "VISA", title: "Visa *1234", exp: "Expires 3/2028", label: "Visa ending 1234" },
+    { id: "bank", kind: "bank", brand: "bank", title: "Bank account *2345", label: "Bank account ending 2345" }
+  ];
+  var BILL_ADDR = ["4520 Sunset Blvd, Suite 210", "Los Angeles, CA 90027, USA"];
+  var STATES = ["CA", "NY", "TX", "WA", "OR", "FL", "IL", "MA"].map((s) => ({ value: s, label: s }));
+  var MONTHS = Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1), label: String(i + 1).padStart(2, "0") }));
+  function PanelShell({ title, onClose, footer, children }) {
+    return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "o3-panel-scrim", onClick: onClose, "aria-hidden": "true" }), /* @__PURE__ */ React.createElement("section", { className: "o3-panel", role: "dialog", "aria-modal": "true", "aria-label": title }, /* @__PURE__ */ React.createElement("header", { className: "o3-panel__head" }, /* @__PURE__ */ React.createElement("h2", null, title), /* @__PURE__ */ React.createElement("button", { type: "button", className: "o3-panel__x", "aria-label": "Close " + title.toLowerCase(), onClick: onClose }, /* @__PURE__ */ React.createElement(I.Icon.Close, null))), /* @__PURE__ */ React.createElement("div", { className: "o3-panel__body" }, children), /* @__PURE__ */ React.createElement("footer", { className: "o3-panel__foot" }, footer)));
+  }
+  function AppliesTo({ names }) {
+    const [open, setOpen] = useState(false);
+    return /* @__PURE__ */ React.createElement("div", { className: "o3-applies" }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "o3-applies__head", "aria-expanded": open, onClick: () => setOpen(!open) }, /* @__PURE__ */ React.createElement("span", { className: "o3-applies__label" }, "Changes apply to:"), open ? /* @__PURE__ */ React.createElement(I.Icon.ChevronUp, { size: "small" }) : /* @__PURE__ */ React.createElement(I.Icon.ChevronDown, { size: "small" })), /* @__PURE__ */ React.createElement("div", { className: "o3-applies__names" }, open ? names.join(", ") : /* @__PURE__ */ React.createElement(React.Fragment, null, names[0], names.length > 1 ? /* @__PURE__ */ React.createElement("span", { className: "o3-applies__more" }, "+", names.length - 1) : null)));
+  }
+  var Radio = ({ checked, onClick, label }) => /* @__PURE__ */ React.createElement("button", { type: "button", role: "radio", "aria-checked": checked, "aria-label": label, className: "o3-radio" + (checked ? " is-on" : ""), onClick });
+  function PmPanel({ names, methods, setMethods, initial, onCancel, onApply }) {
+    const [view, setView] = useState("list");
+    const [choice, setChoice] = useState(initial || "visa");
+    const [f, setF] = useState({ type: "card", num: "", mon: "", yr: "", cvv: "", name: "", useCo: false, country: "USA", street: "", apt: "", city: "", state: "CA", zip: "", routing: "", acct: "", perm: true });
+    const upd = (k) => (e, info) => setF((x) => ({ ...x, [k]: pick(e, info) }));
+    const digits = f.num.replace(/\D/g, "");
+    const brand = digits[0] === "4" ? "VISA" : digits[0] === "5" ? "Mastercard" : digits[0] === "3" ? "Amex" : "";
+    const okCard = digits.length >= 15 && f.name.trim() && f.mon && /^\d{4}$/.test(f.yr) && /^\d{3,4}$/.test(f.cvv) && (f.useCo || f.street && f.city && f.zip) && f.perm;
+    const okBank = /^\d{9}$/.test(f.routing) && f.acct.replace(/\D/g, "").length >= 4 && f.name.trim() && f.perm;
+    const add = () => {
+      const last4 = (f.type === "card" ? digits : f.acct.replace(/\D/g, "")).slice(-4);
+      const m = f.type === "card" ? { id: "n" + Date.now(), kind: "card", brand: brand || "Card", title: (brand || "Card") + " *" + last4, exp: "Expires " + f.mon + "/" + f.yr, label: (brand || "Card") + " ending " + last4 } : { id: "n" + Date.now(), kind: "bank", brand: "bank", title: "Bank account *" + last4, label: "Bank account ending " + last4 };
+      setMethods((x) => [...x, m]);
+      setChoice(m.id);
+      setView("list");
+    };
+    if (view === "add") return /* @__PURE__ */ React.createElement(PanelShell, { title: "Add payment method", onClose: onCancel, footer: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", onClick: () => setView("list") }, "Back"), /* @__PURE__ */ React.createElement(I.Button, { priority: "primary", disabled: !(f.type === "card" ? okCard : okBank), onClick: add }, "Add payment")) }, /* @__PURE__ */ React.createElement("div", { className: "o3-form2" }, /* @__PURE__ */ React.createElement("div", { className: "o3-radios", role: "radiogroup", "aria-label": "Payment type" }, /* @__PURE__ */ React.createElement("label", { className: "o3-radiolabel" }, /* @__PURE__ */ React.createElement(Radio, { checked: f.type === "card", label: "Credit card", onClick: () => setF((x) => ({ ...x, type: "card" })) }), "Credit card"), /* @__PURE__ */ React.createElement("label", { className: "o3-radiolabel" }, /* @__PURE__ */ React.createElement(Radio, { checked: f.type === "bank", label: "Bank transfer", onClick: () => setF((x) => ({ ...x, type: "bank" })) }), "Bank transfer")), f.type === "card" ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Card number"), /* @__PURE__ */ React.createElement("div", { className: "o3-cardnum" }, /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Card number", placeholder: "1234 5678 9012 3456", value: f.num, onChange: upd("num") }), brand ? /* @__PURE__ */ React.createElement("span", { className: "o3-brand" }, brand) : null)), /* @__PURE__ */ React.createElement("div", { className: "o3-row3" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Expiration"), /* @__PURE__ */ React.createElement(I.OptionsDropdown, { width: "100%", "aria-label": "Expiration month", placeholder: "Month", value: f.mon, onChange: upd("mon"), options: MONTHS })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "\xA0"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Expiration year", placeholder: "Year", value: f.yr, onChange: upd("yr") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "CVV"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "CVV", placeholder: "123", value: f.cvv, onChange: upd("cvv") }))), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Name on card"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Name on card", value: f.name, onChange: upd("name") })), /* @__PURE__ */ React.createElement(I.Checkbox, { checked: f.useCo, onChange: () => setF((x) => ({ ...x, useCo: !x.useCo })) }, "Use company address for billing address"), f.useCo ? /* @__PURE__ */ React.createElement(I.B3, null, BILL_ADDR.join(", ")) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Country"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Country", value: f.country, onChange: upd("country") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Street address"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Street address", value: f.street, onChange: upd("street") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Apartment, building, floor, suite, etc."), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Apartment, building, floor, suite", value: f.apt, onChange: upd("apt") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "City"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "City", value: f.city, onChange: upd("city") })), /* @__PURE__ */ React.createElement("div", { className: "o3-row2" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "State"), /* @__PURE__ */ React.createElement(I.OptionsDropdown, { width: "100%", "aria-label": "State", value: f.state, onChange: upd("state"), options: STATES })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "ZIP code"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "ZIP code", value: f.zip, onChange: upd("zip") }))))) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Routing number"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Routing number", placeholder: "9 digits", value: f.routing, onChange: upd("routing") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Account number"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Account number", value: f.acct, onChange: upd("acct") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Account holder name"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Account holder name", value: f.name, onChange: upd("name") }))), /* @__PURE__ */ React.createElement(I.Checkbox, { checked: f.perm, onChange: () => setF((x) => ({ ...x, perm: !x.perm })) }, "I give my permission to Intuit to store the payment method")));
+    const sel = methods.find((m) => m.id === choice);
+    return /* @__PURE__ */ React.createElement(PanelShell, { title: "Edit payment method", onClose: onCancel, footer: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", onClick: onCancel }, "Cancel"), /* @__PURE__ */ React.createElement(I.Button, { priority: "primary", disabled: !sel, onClick: () => onApply(sel.label) }, "Use payment method for " + names.length + " " + plural(names.length, "entity", "entities"))) }, /* @__PURE__ */ React.createElement(AppliesTo, { names }), /* @__PURE__ */ React.createElement("h3", { className: "o3-panel__sub" }, "Saved payment methods"), /* @__PURE__ */ React.createElement("div", { className: "o3-pms", role: "radiogroup", "aria-label": "Saved payment methods" }, methods.map((m) => /* @__PURE__ */ React.createElement("div", { key: m.id, className: "o3-pm" + (choice === m.id ? " is-on" : ""), onClick: () => setChoice(m.id) }, /* @__PURE__ */ React.createElement(Radio, { checked: choice === m.id, label: m.title, onClick: () => setChoice(m.id) }), /* @__PURE__ */ React.createElement("span", { className: "o3-pm__logo o3-pm__logo--" + (m.brand === "intuit" ? "intuit" : m.brand === "bank" ? "bank" : "card"), "aria-hidden": "true" }, m.brand === "intuit" ? "intuit" : m.brand === "bank" ? /* @__PURE__ */ React.createElement(I.Icon.Briefcase, { size: "small" }) : m.brand), /* @__PURE__ */ React.createElement("div", { className: "o3-pm__text" }, m.badge ? /* @__PURE__ */ React.createElement("span", { className: "o3-pm__badge" }, m.badge) : null, /* @__PURE__ */ React.createElement("div", { className: "o3-pm__title" }, m.title, m.line ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("br", null), m.line) : null, m.exp ? /* @__PURE__ */ React.createElement("span", { className: "o3-pm__exp" }, " ", m.exp) : null), /* @__PURE__ */ React.createElement("div", { className: "o3-pm__meta" }, "Priya Raman"), m.kind === "card" ? /* @__PURE__ */ React.createElement("div", { className: "o3-pm__addr" }, /* @__PURE__ */ React.createElement("strong", null, "Billing address"), /* @__PURE__ */ React.createElement("span", null, BILL_ADDR[0]), /* @__PURE__ */ React.createElement("span", null, BILL_ADDR[1])) : null), /* @__PURE__ */ React.createElement("button", { type: "button", className: "o3-pm__edit", "aria-label": "Edit " + m.title, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement(I.Icon.Edit, { size: "small" }))))), /* @__PURE__ */ React.createElement(I.Link, { href: "#add", type: "standalone", size: "B3", weight: "regular", onClick: (e) => {
       e.preventDefault();
-      onData(kind === "ids" ? sampleIds(n) : sampleNew(n), "sample file");
-    } }, "Use sample data")), note ? /* @__PURE__ */ React.createElement("div", { role: "status", className: "o3-csv__note" }, /* @__PURE__ */ React.createElement(I.B4, null, note)) : null);
+      setView("add");
+    } }, "+ Add payment method"), /* @__PURE__ */ React.createElement("p", { className: "o3-panel__legal" }, "By selecting Use payment method, I understand that I am enrolling in a QuickBooks Online subscription program. I authorize Intuit to charge my payment method for the subscriptions I am currently subscribed to and any future subscriptions (including usage charges), unless I cancel. To cancel, sign in and go to the billing & subscription page."));
+  }
+  function AddrPanel({ names, onCancel, onApply }) {
+    const [f, setF] = useState({ street: "", apt: "", city: "", state: "CA", zip: "" });
+    const upd = (k) => (e, info) => setF((x) => ({ ...x, [k]: pick(e, info) }));
+    const ok = f.street.trim() && f.city.trim() && /^\d{5}$/.test(f.zip);
+    return /* @__PURE__ */ React.createElement(PanelShell, { title: "Edit address", onClose: onCancel, footer: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", onClick: onCancel }, "Cancel"), /* @__PURE__ */ React.createElement(I.Button, { priority: "primary", disabled: !ok, onClick: () => onApply(f.street + (f.apt ? ", " + f.apt : "") + ", " + f.city + ", " + f.state + " " + f.zip) }, "Use address for " + names.length + " " + plural(names.length, "entity", "entities"))) }, /* @__PURE__ */ React.createElement(AppliesTo, { names }), /* @__PURE__ */ React.createElement(I.B3, null, "The address sets sales tax for these entities. It\u2019s needed before the order is placed."), /* @__PURE__ */ React.createElement("div", { className: "o3-form2" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Street address"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Street address", value: f.street, onChange: upd("street") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "Apartment, building, floor, suite, etc."), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "Apartment, building, floor, suite", value: f.apt, onChange: upd("apt") })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "City"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "City", value: f.city, onChange: upd("city") })), /* @__PURE__ */ React.createElement("div", { className: "o3-row2" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "State"), /* @__PURE__ */ React.createElement(I.OptionsDropdown, { width: "100%", "aria-label": "State", value: f.state, onChange: upd("state"), options: STATES })), /* @__PURE__ */ React.createElement("div", { className: "o3-fld" }, /* @__PURE__ */ React.createElement("div", { className: "o3-fld__lbl" }, "ZIP code"), /* @__PURE__ */ React.createElement(I.TextField, { width: "100%", "aria-label": "ZIP code", value: f.zip, onChange: upd("zip") })))));
   }
   function Summary({ rows }) {
     return /* @__PURE__ */ React.createElement("dl", { className: "o3-summary" }, rows.map(([k, v], i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "o3-summary__row" }, /* @__PURE__ */ React.createElement("dt", null, k), /* @__PURE__ */ React.createElement("dd", null, `: ${v}`))));
@@ -2931,8 +3025,8 @@ window.__FlowComponent = Component;</script>
   function CompanionHeader({ onExpand, onClose }) {
     return /* @__PURE__ */ React.createElement("div", { className: "omni-header" }, /* @__PURE__ */ React.createElement("div", { className: "omni-header__title" }, /* @__PURE__ */ React.createElement("span", null, "Intuit Intelligence"), /* @__PURE__ */ React.createElement(I.Badge, { status: "beta", priority: "primary", capitalization: "all-caps" }, "Beta")), /* @__PURE__ */ React.createElement("div", { className: "omni-header__right" }, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", "aria-label": "Open in full view", onClick: onExpand }, /* @__PURE__ */ React.createElement(I.Icon.Expand, { size: "small" })), /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", "aria-label": "Close Intuit Intelligence", onClick: onClose }, /* @__PURE__ */ React.createElement(I.Icon.Close, { size: "small" }))));
   }
-  function ImmersiveHeader({ title, showToggle, onToggle, onExit, onClose }) {
-    return /* @__PURE__ */ React.createElement("div", { className: "omni-header omni-header--immersive" }, /* @__PURE__ */ React.createElement("div", { className: "omni-header__left" }, showToggle ? /* @__PURE__ */ React.createElement("button", { type: "button", className: "omni-iconbtn", "aria-label": "Show chat history", onClick: onToggle }, /* @__PURE__ */ React.createElement(SidebarIcon, null)) : null, /* @__PURE__ */ React.createElement("span", { className: "omni-crumb", title }, title)), /* @__PURE__ */ React.createElement("div", { className: "omni-header__right" }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "omni-iconbtn omni-iconbtn--36", "aria-label": "Exit full view", onClick: onExit }, /* @__PURE__ */ React.createElement(ExitFullIcon, null)), /* @__PURE__ */ React.createElement("button", { type: "button", className: "omni-iconbtn omni-iconbtn--36", "aria-label": "Close Intuit Intelligence", onClick: onClose }, /* @__PURE__ */ React.createElement(I.Icon.Close, null))));
+  function ImmersiveHeader({ title, stage, showToggle, onToggle, onExit, onClose, order }) {
+    return /* @__PURE__ */ React.createElement("div", { className: "omni-header omni-header--immersive" }, /* @__PURE__ */ React.createElement("div", { className: "omni-header__left" }, showToggle ? /* @__PURE__ */ React.createElement("button", { type: "button", className: "omni-iconbtn", "aria-label": "Show chat history", onClick: onToggle }, /* @__PURE__ */ React.createElement(SidebarIcon, null)) : null, /* @__PURE__ */ React.createElement("span", { className: "omni-crumb", title }, title), stage ? /* @__PURE__ */ React.createElement("span", { className: "o3-stage", "aria-label": "You are on " + stage }, stage) : null), /* @__PURE__ */ React.createElement("div", { className: "omni-header__right" }, order ? /* @__PURE__ */ React.createElement(I.Button, { priority: "secondary", size: "small", "aria-pressed": order.open, onClick: order.toggle }, /* @__PURE__ */ React.createElement(I.Icon.DocumentText, { size: "small" }), order.open ? "Hide your order" : "View your order") : null, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", onClick: onExit }, /* @__PURE__ */ React.createElement(ExitFullIcon, null), "Exit full view"), /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", "aria-label": "Close Intuit Intelligence and go to Home", onClick: onClose }, /* @__PURE__ */ React.createElement(I.Icon.Close, { size: "small" }), "Close")));
   }
   function ChatSidebar({ floating, onClose, onNew }) {
     const nav = [["New chat", onNew], ["Automations"], ["Connectors"], ["Settings"]];
@@ -2951,7 +3045,7 @@ window.__FlowComponent = Component;</script>
     return /* @__PURE__ */ React.createElement("section", { className: "o3-hero " + (placed ? "o3-hero--done" : "o3-hero--sched"), "aria-label": placed ? "Order placed" : "Scheduled order" }, /* @__PURE__ */ React.createElement("div", { className: "o3-hero__head" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "o3-hero__name" }, "Harbor Point Holdings"), /* @__PURE__ */ React.createElement("div", { className: "o3-hero__id" }, "Company ID: 934145839000"))), /* @__PURE__ */ React.createElement("div", { className: "o3-hero__rule" }), /* @__PURE__ */ React.createElement("div", { className: "o3-hero__row" }, /* @__PURE__ */ React.createElement("div", { className: "o3-hero__lead" }, /* @__PURE__ */ React.createElement("span", { className: "o3-hero__icon " + (placed ? "is-done" : "is-sched"), "aria-hidden": "true" }, placed ? /* @__PURE__ */ React.createElement("svg", { width: "32", height: "32", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "1.6", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M5 12.5l4.5 4.5L19 7.5" })) : /* @__PURE__ */ React.createElement("svg", { width: "28", height: "28", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "1.6", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "3.5", y: "5", width: "17", height: "15", rx: "2.5" }), /* @__PURE__ */ React.createElement("path", { d: "M3.5 10h17M8 3v4M16 3v4" }))), /* @__PURE__ */ React.createElement("h2", { className: "o3-hero__title" }, placed ? "Your order is placed on " + PLACED_ON : "Your order is scheduled"))), /* @__PURE__ */ React.createElement("div", { className: "o3-hero__rule" }), placed ? /* @__PURE__ */ React.createElement("div", { className: "o3-hero__meta" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "o3-hero__label" }, "Order will be billed on"), /* @__PURE__ */ React.createElement("div", { className: "o3-hero__mv" }, BILLS_ON)), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "o3-hero__label" }, "Order ID"), /* @__PURE__ */ React.createElement("div", { className: "o3-hero__mv" }, "83184207"))) : /* @__PURE__ */ React.createElement("div", { className: "o3-hero__meta", role: "status" }, /* @__PURE__ */ React.createElement("div", { className: "o3-hero__note" }, /* @__PURE__ */ React.createElement("span", { className: "o3-hero__dot", "aria-hidden": "true" }), "You\u2019re all set. We\u2019ll place your order automatically once linking is done.")));
   }
   function CanvasContainer({ title, onClose, children }) {
-    return /* @__PURE__ */ React.createElement("section", { className: "omni-canvas", "aria-label": title }, /* @__PURE__ */ React.createElement("div", { className: "omni-canvas__header" }, /* @__PURE__ */ React.createElement("div", { className: "omni-canvas__titlewrap" }, /* @__PURE__ */ React.createElement("span", { className: "omni-canvas__title" }, title), /* @__PURE__ */ React.createElement(I.Badge, { status: "info", priority: "secondary", capitalization: "all-caps" }, "View only")), /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "medium", onClick: onClose }, "Close")), /* @__PURE__ */ React.createElement("div", { className: "omni-canvas__body" }, children));
+    return /* @__PURE__ */ React.createElement("section", { className: "omni-canvas", "aria-label": title }, /* @__PURE__ */ React.createElement("div", { className: "omni-canvas__header" }, /* @__PURE__ */ React.createElement("div", { className: "omni-canvas__titlewrap" }, /* @__PURE__ */ React.createElement("span", { className: "omni-canvas__title" }, title), /* @__PURE__ */ React.createElement(I.Badge, { status: "info", priority: "secondary", capitalization: "all-caps" }, "View only")), /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "medium", "aria-label": "Close the order view and keep chatting", onClick: onClose }, /* @__PURE__ */ React.createElement(I.Icon.Close, { size: "small" }), "Close order view")), /* @__PURE__ */ React.createElement("div", { className: "omni-canvas__body" }, children));
   }
   var RAIL_ITEMS = [["Create", "Create"], ["Bookmarks", "Bookmarks"], ["Home", "Home"], ["Feed", "Feed"], ["Reports", "Reports"], ["My apps", "My apps"]];
   var PINNED = [["Accounting", "Accounting"], ["Expenses", "Expenses"], ["Sales", "Sales"]];
@@ -2986,6 +3080,9 @@ window.__FlowComponent = Component;</script>
     const [lens, setLens] = useState("entity");
     const [openRows, setOpenRows] = useState({});
     const [cardRev, setCardRev] = useState(0);
+    const [pick9, setPick9] = useState([]);
+    const [panel, setPanel] = useState(null);
+    const [methods, setMethods] = useState(PM_INITIAL);
     const homeRef = useRef(null);
     const [tipDone, setTipDone] = useState(false);
     useEffect(() => {
@@ -3064,9 +3161,9 @@ window.__FlowComponent = Component;</script>
         setStarted(true);
         const found = [saved ? "a scheduled order" : null, savedCart ? "a saved cart" : null].filter(Boolean);
         reply([{ title: "Reading contract CTR-10482", steps: ["Your contract covers " + CONTRACT + " entities", inUse + " are in use"] }].concat(found.length ? [{ title: "Checking for saved and scheduled orders", steps: found }] : []), () => ({
-          text: [found.length ? "Hi Priya. You have " + found.join(" and ") + " from earlier. Pick up where you left off, or start a new order below." : "Hi Priya. Let\u2019s get your order ready. I\u2019ll ask one question at a time and keep your order up to date as we go. Open the Canvas any time to see the order so far."],
+          text: [found.length ? "Hi Priya. You have " + found.join(" and ") + " from earlier. Pick up where you left off, or start a new order below." : "Hi Priya. Let\u2019s get your order ready. I\u2019ll ask one question at a time. Once you add something, you can view your order at any time from the top of this page."],
+          notes: [{ title: "You won\u2019t see prices in this order.", text: "You\u2019re only placing the order now. Charges, including taxes and credits, are worked out and billed on your billing date, " + BILLS_ON + "." }],
           cards: [saved ? { kind: "saved" } : null, savedCart ? { kind: "savedcart" } : null].filter(Boolean),
-          canvasCard: true,
           footer: true
         }), "Getting your order ready", after || (() => askIntent()));
       } else if (after) after();
@@ -3077,7 +3174,7 @@ window.__FlowComponent = Component;</script>
       reply([{ title: "Understanding your request" }, { title: "Preparing the full view", steps: ["Entities, products, details and cart in one place"] }], () => ({
         text: ["I can help you add entities and products in full view, one step at a time. Nothing is ordered until you confirm." + (saved || savedCart ? " You also have " + [saved ? "a scheduled order" : null, savedCart ? "a saved cart" : null].filter(Boolean).join(" and ") + " from earlier. I\u2019ll show " + (saved && savedCart ? "them" : "it") + " there." : "")],
         card: { kind: "start" },
-        chips: [chip("Not now", () => {
+        chips: [chip("Start adding entities and products", () => openFull()), chip("Not now", () => {
           sendUser("Not now");
           reply([{ title: "Noted" }], () => ({ text: ["Okay. Ask me any time, or pick Add entities & products from the entity menu."], footer: true }));
         })],
@@ -3124,7 +3221,9 @@ window.__FlowComponent = Component;</script>
       const vals = pre || {};
       const known = [vals.total ? vals.total + " " + plural(+vals.total, "entity", "entities") : null, vals.qbo !== void 0 ? vals.qbo + " on QuickBooks Online" : null].filter(Boolean);
       reply([{ title: "Checking your contract", steps: ["Covers " + CONTRACT + " entities, " + (EXISTING.length + S.current.extra.length) + " in use", "Each extra one is billed as an extra entity seat"] }], () => ({
-        text: [known.length ? "Got it: " + known.join(", ") + ". I just need the rest." : "Let\u2019s start with the new entities. First, how many are you adding?"]
+        text: [known.length ? "Got it: " + known.join(", ") + ". I just need the rest." : "Let\u2019s start with the new entities. Here\u2019s the room you have in your contract."],
+        card: { kind: "room" },
+        notes: [{ title: "What I\u2019ll ask", text: "How many entities, how many are already on QuickBooks Online, their company IDs (or a CSV), and the new entities\u2019 names and addresses. Use the arrow on each question to go back." }]
       }), "Preparing your questions", () => {
         const fields = buildEntityFields(vals, EXISTING.length + S.current.extra.length);
         const i = Math.max(0, fields.findIndex((f) => vals[f.key] === void 0));
@@ -3196,7 +3295,8 @@ window.__FlowComponent = Component;</script>
       }
       reply([{ title: "Noted" }], () => ({
         text: ["Okay. The new entities are in your order with an Intuit Enterprise Suite seat. What next?"],
-        chips: [chip("Add more entities", () => startEntities("Add more entities")), chip("Add products to existing entities", () => askSelect(null, "Add products to existing entities")), chip("Review entity details", () => askDetails("Review entity details"))],
+        canvasCard: true,
+        chips: [chip("Add products to the new entities", () => askSelectNew(w.ids)), chip("Add products to existing entities", () => askSelect(null, "Add products to existing entities")), chip("Review entity details", () => askDetails("Review entity details")), chip("Add more entities", () => startEntities("Add more entities"))],
         footer: true
       }));
     };
@@ -3206,30 +3306,133 @@ window.__FlowComponent = Component;</script>
       setPhase("select");
       reply([{ title: "Listing your new entities", steps: [ids.length + " " + plural(ids.length, "entity", "entities")] }], () => ({
         text: ["Here are your new entities, all selected. Clear any that don\u2019t need products, then continue."],
-        card: { kind: "select", scope: "new", ids, page: 0 },
+        card: { kind: "select", scope: "new", purpose: "products", ids, page: 0 },
         canvasCard: true,
-        footer: true
+        footer: true,
+        chips: [chip("Skip products for now", () => S.current.mode === "both" ? askSelect(null, "Skip products for now", "Okay. Now choose the existing entities that need products.") : nextSteps("Skip products for now", "Okay, the new entities keep just their Intuit Enterprise Suite seat for now."))]
       }), "Listing your new entities");
+    };
+    const newWithoutProducts = () => {
+      const st = S.current;
+      return st.extra.filter((e) => (st.cart[e.id] || []).every((l) => l.key === "ies")).map((e) => e.id);
+    };
+    const nextSteps = (userText, lead) => {
+      if (userText) sendUser(userText);
+      reply([{ title: "Checking your order" }], () => ({
+        text: [lead + " What next?"],
+        canvasCard: true,
+        footer: true,
+        chips: [chip("Review entity details", () => askDetails("Review entity details"))].concat(newWithoutProducts().length ? [chip("Add products to the new entities", () => askSelectNew(newWithoutProducts()))] : []).concat([chip("Add products to more entities", () => askSelect(null, "Add products to more entities")), chip("Add more entities", () => startEntities("Add more entities"))])
+      }));
+    };
+    const askRemove = (text) => {
+      if (text) sendUser(text);
+      expireCards("select");
+      setPick9([]);
+      const st = S.current;
+      if (!Object.keys(st.cart).some((id) => st.cart[id].length)) {
+        reply([{ title: "Checking your order" }], () => ({ text: ["Your order is empty, so there\u2019s nothing to remove."], footer: true }));
+        return;
+      }
+      reply([{ title: "Listing what\u2019s in your order" }], () => ({
+        text: ["Select what to remove. Removing a new entity\u2019s last item removes the entity from the order too."],
+        card: { kind: "select", scope: "lines", purpose: "remove", page: 0 },
+        footer: true,
+        chips: [chip("Keep everything", () => askCart("Keep everything"))]
+      }), "Listing your items");
+    };
+    const doRemove = (ids) => {
+      expireCards("select");
+      const n = ids.length;
+      sendUser("Remove " + n + " " + plural(n, "item", "items"));
+      const st = S.current;
+      const nc = {};
+      Object.keys(st.cart).forEach((id) => {
+        nc[id] = st.cart[id].filter((l) => !ids.includes(id + "::" + l.key));
+      });
+      const goneNew = st.extra.filter((e) => !(nc[e.id] || []).length).map((e) => e.id);
+      setCart(nc);
+      if (goneNew.length) setExtra((x) => x.filter((e) => !goneNew.includes(e.id)));
+      setPick9([]);
+      setPhase("cart");
+      reply([{ title: "Updating your order", steps: [n + " " + plural(n, "item", "items") + " removed"].concat(goneNew.length ? [goneNew.length + " new " + plural(goneNew.length, "entity", "entities") + " removed"] : []) }], () => ({
+        text: ["Removed " + n + " " + plural(n, "item", "items") + (goneNew.length ? " and " + goneNew.length + " new " + plural(goneNew.length, "entity", "entities") : "") + " from your order."],
+        canvasCard: true,
+        footer: true,
+        chips: [chip("Review cart", () => askCart("Review cart")), chip("Remove more items", () => askRemove("Remove more items")), chip("Add products to more entities", () => askSelect(null, "Add products to more entities"))]
+      }), "Updating your order");
+    };
+    const sendInvitesNow = () => {
+      const qs = S.current.extra.filter((e) => e.qbo);
+      const again = S.current.invites === "sent";
+      setInvites("sent");
+      sendUser(again ? "Resend the invites" : "Send the invites");
+      reply([{ title: "Sending link invites", steps: qs.slice(0, 3).map((e) => e.name) }], () => ({ text: ["Done. I\u2019ll tell you here, and by email, when each company accepts."], chips: [chip("Review cart", () => askCart("Review cart")), chip("Back to entity details", () => askDetails("Back to entity details"))], footer: true }), "Sending invites");
+    };
+    const openPanel = (kind, ids) => {
+      setPanel({ kind, ids });
+    };
+    const doSelectAction = (c, chosen) => {
+      const purpose = c.purpose || "products";
+      if (purpose === "products") {
+        expireCards("select");
+        return askProducts(chosen, "Add products to " + chosen.length + " " + plural(chosen.length, "entity", "entities"), c.scope === "new" && S.current.mode === "both" ? "existing" : void 0, c.scope);
+      }
+      if (purpose === "remove") return doRemove(chosen);
+      openPanel(purpose, chosen);
+    };
+    const applyPanel = (value) => {
+      const p = panel;
+      if (!p) return;
+      setPanel(null);
+      expireCards("select");
+      setPick9([]);
+      const names = p.ids.map((id) => byId(id).name);
+      const n = p.ids.length;
+      if (p.kind === "pm") setPmOf((o) => {
+        const x = { ...o };
+        p.ids.forEach((id) => {
+          x[id] = value;
+        });
+        return x;
+      });
+      else setAddrOf((o) => {
+        const x = { ...o };
+        p.ids.forEach((id) => {
+          x[id] = value;
+        });
+        return x;
+      });
+      sendUser((p.kind === "pm" ? "Use " + value : "Use " + value) + " for " + (n === 1 ? names[0] : n + " entities"));
+      showDetails("Updated the " + (p.kind === "pm" ? "payment method" : "address") + " for " + n + " " + plural(n, "entity", "entities") + ".");
     };
     const askSelect = (preIds, text, lead) => {
       expireCards("select");
       if (text) sendUser(text);
-      setSel([]);
+      setSel((preIds || []).filter((id) => EXISTING.some((e) => e.id === id)));
       setPhase("select");
-      reply([{ title: "Loading your entities", steps: [EXISTING.length + S.current.extra.length + " entities"] }], () => ({
-        text: [lead || "Choose the existing entities to add products to."],
-        card: { kind: "select", scope: "existing", page: 0 },
+      reply([{ title: "Loading your entities", steps: [EXISTING.length + " existing entities"] }], () => ({
+        text: [(lead || "Choose the existing entities to add products to.") + " You can also type names, \u201Cselect all\u201D, or \u201Cfind \u2026\u201D to filter."],
+        card: { kind: "select", scope: "existing", purpose: "products", page: 0 },
         canvasCard: true,
-        footer: true
+        footer: true,
+        chips: [chip("Skip this step", () => nextSteps("Skip this step", "Okay, no products for existing entities this time."))].concat(newWithoutProducts().length ? [chip("Add products to the new entities", () => askSelectNew(newWithoutProducts()))] : [])
       }), "Loading your entities");
     };
     const setCardPage = (mid, p) => setMsgs((m) => m.map((x) => x.id === mid ? { ...x, card: { ...x.card, page: p } } : x));
-    const askProducts = (ids, text, next) => {
+    const askProducts = (ids, text, next, scope) => {
       if (text) sendUser(text);
       setSel(ids);
       reply([{ title: "Reading the " + ids.length + " " + plural(ids.length, "entity", "entities") + " you chose", steps: ids.slice(0, 3).map((id) => byId(id).name) }], () => ({
-        text: ["Which products should I add? I\u2019ll ask about each plan next."]
-      }), "Preparing your options", () => setWidget({ kind: "products", ids, i: 0, chosen: [], answers: [], next }));
+        text: ["Which products should I add? I\u2019ll ask about each plan next."],
+        notes: [{ title: "Plans apply per entity.", text: "Each entity you chose gets the same products and plans. You can change a single entity later in the cart." }]
+      }), "Preparing your options", () => setWidget({ kind: "products", ids, i: 0, chosen: [], answers: [], next, back: scope === "new" ? () => {
+        setWidget(null);
+        askSelectNew(ids);
+      } : scope === "existing" ? () => {
+        setWidget(null);
+        askSelect(ids, null, "Change the selection, then continue.");
+      } : null }));
     };
     const finishProducts = (w, plans) => {
       const ids = w.ids;
@@ -3263,7 +3466,13 @@ window.__FlowComponent = Component;</script>
     const showDetails = (lead) => {
       setPhase("details");
       return reply([{ title: "Collecting entity details", steps: ["Addresses", "Payment methods", "Linking status"] }], () => ({
-        text: [(lead ? lead + " " : "") + "Here are the entities in this order with their addresses and payment methods. An address is needed before the order is placed."],
+        text: [(lead ? lead + " " : "") + "Here are the entities in this order with their addresses and payment methods."],
+        notes: (() => {
+          const st = S.current;
+          const ids = Object.keys(st.cart).filter((id) => st.cart[id].length);
+          const noAddr = ids.filter((id, i) => !(st.addrOf[id] || (byId(id).isNew ? byId(id).addr : "x"))).length;
+          return noAddr ? [{ title: noAddr + " " + plural(noAddr, "entity needs", "entities need") + " an address.", text: "You can add it now or later, but it\u2019s needed before the order is placed because it sets sales tax." }] : [{ title: "Every entity has an address.", text: "Check the payment methods, then review the cart.", tone: "success" }];
+        })(),
         card: { kind: "details" },
         canvasCard: true,
         chips: detailsChips(),
@@ -3299,12 +3508,16 @@ window.__FlowComponent = Component;</script>
       return sortIds(Object.keys(st.cart).filter((id) => st.cart[id].length));
     };
     const askPm = (text) => {
-      sendUser(text);
-      reply([{ title: "Reading your payment methods" }], () => ({ text: ["Which entities should get a new payment method?"] }), "Preparing your options", () => setWidget({ kind: "pm", step: 0, ids: [] }));
+      if (text) sendUser(text);
+      expireCards("select");
+      setPick9([]);
+      reply([{ title: "Reading the entities in your order" }], () => ({ text: ["Select the entities to update, then choose or add the payment method. You can also type names or \u201Cselect all\u201D."], card: { kind: "select", scope: "order", purpose: "pm", page: 0 }, footer: true, chips: [chip("Back to entity details", () => askDetails("Back to entity details"))] }), "Preparing your options");
     };
     const askAddr = (text) => {
-      sendUser(text);
-      reply([{ title: "Reading the addresses" }], () => ({ text: ["Which entity\u2019s address do you want to update?"] }), "Preparing your options", () => setWidget({ kind: "addr", step: 0, id: null }));
+      if (text) sendUser(text);
+      expireCards("select");
+      setPick9([]);
+      reply([{ title: "Reading the addresses" }], () => ({ text: ["Select the entities to update, then enter the address. You can also type names or \u201Cselect all\u201D."], card: { kind: "select", scope: "order", purpose: "addr", page: 0 }, footer: true, chips: [chip("Back to entity details", () => askDetails("Back to entity details"))] }), "Preparing your options");
     };
     const askInvites = (text) => {
       sendUser(text);
@@ -3326,7 +3539,7 @@ window.__FlowComponent = Component;</script>
         text: [linking ? "Here\u2019s what\u2019s in your order. Some QuickBooks Online companies still need to accept their link invites, so I\u2019ll schedule the order and place it once linking is done." + (pending ? " I\u2019ll send the invites when you schedule it." : "") : "Here\u2019s what\u2019s in your order. Place it when you\u2019re ready. Nothing is charged today. You\u2019ll be charged on your billing date, " + BILLS_ON + "."],
         card: { kind: "cart", sched: linking },
         canvasCard: true,
-        chips: [chip("Save cart", () => saveCart("Save cart")), chip("Back to entity details", () => askDetails("Back to entity details"))],
+        chips: [chip("Remove items", () => askRemove("Remove items")), chip("Save cart", () => saveCart("Save cart")), chip("Back to entity details", () => askDetails("Back to entity details"))],
         footer: true
       }), "Preparing your cart");
     };
@@ -3364,7 +3577,7 @@ window.__FlowComponent = Component;</script>
       reply([{ title: "Unscheduling your order" }], () => ({
         text: ["Your order is no longer scheduled, and your cart is saved. What would you like to change?"],
         canvasCard: true,
-        chips: [chip("Add more entities", () => startEntities("Add more entities")), chip("Add products to more entities", () => askSelect([], "Add products to more entities")), chip("Review cart", () => askCart("Review cart"))],
+        chips: [chip("Review cart", () => askCart("Review cart")), chip("Remove items", () => askRemove("Remove items")), chip("Add products to more entities", () => askSelect([], "Add products to more entities")), chip("Add more entities", () => startEntities("Add more entities"))],
         footer: true
       }));
     };
@@ -3481,6 +3694,45 @@ window.__FlowComponent = Component;</script>
       const consentOpen = st.msgs.some((x) => x.card && x.card.kind === "consent" && !x.card.done);
       if (consentOpen && /^(yes|yep|sure|ok|okay|send|go ahead|please do)\b/.test(lc)) return onConsent(true);
       if (consentOpen && /^(no|nope|not now|later|don.?t)\b/.test(lc)) return onConsent(false);
+      const liveSelMsg = latestAsst && latestAsst.card && latestAsst.card.kind === "select" && !latestAsst.card.done ? latestAsst : null;
+      if (liveSelMsg) {
+        const c = liveSelMsg.card;
+        const purpose = c.purpose || "products";
+        const list = c.scope === "new" ? c.ids : c.scope === "order" ? orderIds() : c.scope === "lines" ? Object.keys(st.cart).flatMap((id) => st.cart[id].map((l) => id + "::" + l.key)) : EXISTING.map((e) => e.id);
+        const pool = purpose === "products" ? st.sel : pick9;
+        const setPool = (v) => {
+          if (purpose === "products") setSel(v);
+          else setPick9(v);
+        };
+        const nameOfId = (id) => (c.scope === "lines" ? byId(id.split("::")[0]).name + " " + id.split("::")[1] : byId(id).name).toLowerCase();
+        const repost = (msg, patch) => {
+          sendUser(t);
+          expireCards("select");
+          reply([{ title: "Updating the list" }], () => ({ text: [msg], card: { ...c, done: false, snap: void 0, ...patch || {} }, footer: true, chips: liveSelMsg.chips }), "Updating the list");
+        };
+        let m9;
+        if (/^(select|choose|pick|tick)?\s*all\b/.test(lc)) {
+          setPool(list.slice());
+          return repost("Selected all " + list.length + ".");
+        }
+        if (/^(clear|deselect all|unselect all|none)\b/.test(lc)) {
+          setPool([]);
+          return repost("Cleared the selection.");
+        }
+        if ((m9 = lc.match(/^(?:search|filter|find|show only|show)\s+(?:for\s+)?(.+)$/)) && !/^(all|everything)$/.test(m9[1])) return repost("Showing entities that match \u201C" + m9[1] + "\u201D.", { filter: m9[1], page: 0 });
+        if (/^(show all|clear filter|reset filter|show everything)/.test(lc)) return repost("Showing everything again.", { filter: "", page: 0 });
+        const hits = list.filter((id) => {
+          const n = nameOfId(id);
+          return lc.includes(n) || n.split(/\s+/).slice(0, 2).join(" ").length > 6 && lc.includes(n.split(/\s+/).slice(0, 2).join(" "));
+        });
+        if (hits.length) {
+          const off = /^(remove|deselect|unselect|uncheck|untick|drop)\b/.test(lc) && purpose !== "remove";
+          const next = off ? pool.filter((id) => !hits.includes(id)) : Array.from(/* @__PURE__ */ new Set([...pool, ...hits]));
+          setPool(next);
+          return repost((off ? "Cleared " : "Selected ") + hits.length + ". " + next.length + " selected now.");
+        }
+      }
+      if (/^(remove|delete|take out|drop)\b|remove (items|entit|products?)/.test(lc)) return goFlow(() => askRemove(t));
       if (/back to home|go home|home page/.test(lc)) {
         sendUser(t);
         return later(() => goHome(), 400);
@@ -3508,7 +3760,7 @@ window.__FlowComponent = Component;</script>
           }
           if (ids.length) {
             sendUser(t);
-            return reply([{ title: "Reading your payment methods" }], () => ({ text: ["Which payment method should " + plural(ids.length, "it", "they") + " use?"] }), "Preparing your options", () => setWidget({ kind: "pm", step: 1, ids }));
+            return openPanel("pm", ids);
           }
           askPm(t);
         });
@@ -3604,7 +3856,8 @@ window.__FlowComponent = Component;</script>
       if (w.kind === "intent") return { type: "single", title: "What would you like to do today?", description: "I\u2019ll guide you through each step.", options: INTENTS, onPick: onIntent };
       if (w.kind === "entities") {
         const f = w.fields[w.i];
-        const base = { title: f.title, description: f.description, total: w.fields.length, cur: w.i + 1 };
+        const prev = w.i > 0 ? () => setWidget({ ...w, i: w.i - 1 }) : S.current.mode ? () => setWidget({ kind: "intent" }) : null;
+        const base = { title: f.title, description: f.description, total: Math.max(2, w.fields.length), cur: w.i + 1, onPrev: prev };
         if (f.type === "choice") return { ...base, type: "single", options: f.options, onPick: (v) => submitEntityField(v) };
         if (f.type === "csv") return { ...base, type: "csv", kind: f.kind, n: f.n, onNext: (rows) => submitEntityField(rows) };
         const total = w.vals.total ? +w.vals.total : null;
@@ -3622,10 +3875,11 @@ window.__FlowComponent = Component;</script>
         const n = w.ids.length;
         if (w.i === 0) return {
           type: "multi",
-          title: "Which products should I add?",
-          description: "For " + n + " " + plural(n, "entity", "entities") + ". Pick one or more.",
-          total: 1 + w.chosen.length,
+          title: "Which products should I add to " + n + " " + plural(n, "entity", "entities") + "?",
+          description: "Pick one or more. I\u2019ll ask about each plan next. Use the back arrow to change the entities.",
+          total: Math.max(2, 1 + w.chosen.length),
           cur: 1,
+          onPrev: w.back || null,
           options: Object.keys(PRODUCTS).map((k) => ({ value: k, label: PRODUCTS[k].name, description: PRODUCTS[k].desc })),
           onNext: (vals) => {
             const chosen = Object.keys(PRODUCTS).filter((k) => vals.includes(k));
@@ -3635,10 +3889,11 @@ window.__FlowComponent = Component;</script>
         const key = w.chosen[w.i - 1];
         return {
           type: "single",
-          title: "Which " + PRODUCTS[key].name + " plan?",
-          description: "For " + n + " " + plural(n, "entity", "entities") + ".",
+          title: "Which " + PRODUCTS[key].name + " plan for the " + n + " " + plural(n, "entity", "entities") + "?",
+          description: "The same plan goes to each of them. You can change it later in the cart.",
           total: 1 + w.chosen.length,
           cur: w.i + 1,
+          onPrev: () => setWidget({ ...w, i: w.i - 1, answers: w.answers.slice(0, Math.max(0, w.i - 2)) }),
           options: PRODUCTS[key].plans.map((p, idx) => ({ value: String(idx), label: p[0], description: p[2] })),
           onPick: (v) => {
             const answers = [...w.answers, v];
@@ -3707,6 +3962,7 @@ window.__FlowComponent = Component;</script>
       const t = String(t0 || "").trim();
       if (!t) return;
       setWFree("");
+      if (/^(back|go back|previous|undo)\b/i.test(t) && wf2.onPrev) return wf2.onPrev();
       const hit = (wf2.options || []).find((o) => o.label.toLowerCase() === t.toLowerCase() || t.length > 3 && o.label.toLowerCase().indexOf(t.toLowerCase()) === 0);
       if (hit && wf2.onPick) return wf2.onPick(hit.value);
       sendUser(t);
@@ -3714,7 +3970,7 @@ window.__FlowComponent = Component;</script>
     };
     const freeRow = (wf2) => ({ label: "Other", placeholder: "Type an answer or ask a question", value: wFree, onChange: (v) => setWFree(String(v || "")), onSubmitText: (v) => onWidgetText(v, wf2) });
     const renderWidget = (wf2) => {
-      const pagination = wf2.total > 1 ? { current: wf2.cur, total: wf2.total } : void 0;
+      const pagination = wf2.total > 1 ? { current: wf2.cur, total: wf2.total, onPrevious: wf2.onPrev || void 0 } : void 0;
       if (wf2.type === "single") return /* @__PURE__ */ React.createElement(O.InputWidget, { size: sz, title: wf2.title, description: wf2.description, pagination }, /* @__PURE__ */ React.createElement(O.SingleSelectChoices, { options: wf2.options, value: void 0, onChange: (v) => wf2.onPick(v), freeText: freeRow(wf2) }));
       if (wf2.type === "multi") return /* @__PURE__ */ React.createElement(O.InputWidget, { size: sz, title: wf2.title, description: wf2.description, pagination, selectedCount: wMulti.length + (wFree.trim() ? 1 : 0), nextDisabled: !wMulti.length && !wFree.trim(), onNext: () => {
         if (!wMulti.length && wFree.trim()) return onWidgetText(wFree, wf2);
@@ -3734,6 +3990,47 @@ window.__FlowComponent = Component;</script>
     });
     const PARENT_LINE = "Harbor Point Holdings \xB7 Company ID: 934145839000";
     const renderCard = (m) => {
+      const el = renderCardInner(m);
+      return el && !m.latest && el.props && el.props.actions ? React.cloneElement(el, { actions: void 0 }) : el;
+    };
+    const ctaChips = (m) => {
+      const out = [];
+      const cards = [m.card].concat(m.cards || []).filter(Boolean);
+      cards.forEach((c) => {
+        if (c.done) return;
+        if (c.kind === "start") out.push(chip("Start adding entities and products", () => openFull()));
+        if (c.kind === "select") {
+          const pool = (c.purpose || "products") === "products" ? sel : pick9;
+          if (pool.length) {
+            const L = { products: "Add products to ", pm: "Update payment for ", addr: "Update address for ", remove: "Remove " }[c.purpose || "products"];
+            const u = c.scope === "lines" ? ["item", "items"] : ["entity", "entities"];
+            out.push(chip(L + pool.length + " " + plural(pool.length, u[0], u[1]), () => doSelectAction(c, sortIds(pool))));
+          }
+        }
+        if (c.kind === "proof" && c.cta) out.push(chip(c.cta.label, c.cta.run));
+        if (c.kind === "consent") {
+          out.push(chip("Send the invites", () => onConsent(true)));
+          out.push(chip("Not now", () => onConsent(false)));
+        }
+        if (c.kind === "details") out.push(chip("Review cart", () => askCart("Review cart")));
+        if (c.kind === "invites" && extra.some((e) => e.qbo)) out.push(chip(invites === "sent" ? "Resend invites" : "Send invites", sendInvitesNow));
+        if (c.kind === "cart") out.push(chip(c.sched ? "Schedule order" : "Place order", () => placeOrder(c.sched ? "scheduled" : "placed")));
+        if (c.kind === "done" && c.orderKind === "scheduled" || c.kind === "saved") {
+          const sv = c.kind === "saved";
+          out.push(chip("Edit order", () => editOrder(sv)));
+          out.push(chip("Cancel schedule", () => cancelSchedule(sv)));
+          out.push(chip("Manage linking invites", () => askInvites("Manage linking invites")));
+          out.push(chip("View payment details", () => askPayment("View payment details")));
+        }
+        if (c.kind === "done" && c.orderKind === "placed") out.push(chip("View payment details", () => askPayment("View payment details")));
+        if (c.kind === "savedcart") {
+          out.push(chip("Resume cart", resumeCart));
+          out.push(chip("Discard saved cart", discardCart));
+        }
+      });
+      return out;
+    };
+    const renderCardInner = (m) => {
       const c = m.card;
       if (!c) return null;
       if (c.kind === "start") return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "Add entities and products", subtitle: c.done ? "Started in full view" : "Opens in full view", actions: c.done ? void 0 : [{ title: "Start adding entities and products", variant: "primary", align: "right", onClick: () => openFull() }] }, /* @__PURE__ */ React.createElement(Summary, { rows: [["Step 1", "Add new entities or choose existing ones"], ["Step 2", "Choose products and plans"], ["Step 3", "Review details, then place your order"]] }));
@@ -3741,40 +4038,65 @@ window.__FlowComponent = Component;</script>
       if (c.kind === "ies") return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "Entities with IES only", subtitle: "12 entities" }, /* @__PURE__ */ React.createElement(I.Table, { divider: "horizontal", summary: "Entities with IES only" }, /* @__PURE__ */ React.createElement(I.Table.Body, null, EXISTING.slice(1, 13).map((e) => /* @__PURE__ */ React.createElement(I.Table.Row, { key: e.id }, /* @__PURE__ */ React.createElement(I.Table.Cell, null, e.name))))));
       if (c.kind === "entities") return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: c.items.length + " " + plural(c.items.length, "entity", "entities") + " added", subtitle: c.beyond ? c.beyond + " beyond your contract" : "All within your contract" }, /* @__PURE__ */ React.createElement(I.Table, { divider: "horizontal", summary: "Entities added" }, /* @__PURE__ */ React.createElement(I.Table.Header, null, /* @__PURE__ */ React.createElement(I.Table.Row, null, /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Entity"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Type"))), /* @__PURE__ */ React.createElement(I.Table.Body, null, c.items.map((e) => /* @__PURE__ */ React.createElement(I.Table.Row, { key: e.id }, /* @__PURE__ */ React.createElement(I.Table.Cell, null, nameCell(e)), /* @__PURE__ */ React.createElement(I.Table.Cell, null, e.qbo ? "On QuickBooks Online" : "New to Intuit"))))));
       if (c.kind === "select") {
-        const live = !c.done;
-        const isNew = c.scope === "new";
-        const list = isNew ? c.ids.map((id) => byId(id)) : EXISTING;
-        const pages = Math.max(1, Math.ceil(list.length / PAGE));
+        const live = !c.done && m.latest;
+        const purpose = c.purpose || "products";
+        const scope = c.scope;
+        let list;
+        if (scope === "new") list = c.ids.map((id) => byId(id)).filter((e) => e.id);
+        else if (scope === "order") list = entityRows().map(({ e, id, i }) => ({ ...e, id, i }));
+        else if (scope === "lines") list = sortIds(cartIds).flatMap((id) => cart[id].map((l) => ({ id: id + "::" + l.key, name: byId(id).name, product: l.name, parent: byId(id).parent })));
+        else list = EXISTING;
+        const q = (c.filter || "").toLowerCase();
+        const shown = q ? list.filter((e) => e.name.toLowerCase().includes(q) || (e.product || "").toLowerCase().includes(q)) : list;
+        const pages = Math.max(1, Math.ceil(shown.length / PAGE));
         const page = Math.min(c.page || 0, pages - 1);
-        const items = list.slice(page * PAGE, page * PAGE + PAGE).map((e) => ({ id: e.id, entity: e.name + (e.parent ? " \xB7 Parent" : ""), type: e.qbo ? "QuickBooks Online" : e.isNew ? "New to Intuit" : (cart[e.id] || []).length ? String(cart[e.id].length) : "\u2013" }));
-        const ids = (live ? sel : c.snap || []).filter((id) => list.some((e) => e.id === id));
+        const colB = scope === "new" ? ["type", "Type"] : scope === "order" ? ["info", purpose === "pm" ? "Payment method" : "Address"] : scope === "lines" ? ["product", "Product"] : ["type", "In your order"];
+        const items = shown.slice(page * PAGE, page * PAGE + PAGE).map((e) => ({
+          id: e.id,
+          entity: e.name + (e.parent ? " \xB7 Parent" : ""),
+          type: scope === "new" ? e.qbo ? "QuickBooks Online" : "New to Intuit" : (cart[e.id] || []).length ? String(cart[e.id].length) : "\u2013",
+          info: scope === "order" ? purpose === "pm" ? pmFor(e.id, e.i) : addrFor(e.id, e.i) || "No address yet" : "",
+          product: e.product || ""
+        }));
+        const pool = purpose === "products" ? sel : pick9;
+        const ids = (live ? pool : c.snap || []).filter((id) => list.some((e) => e.id === id));
+        const setPool = (v) => {
+          selFromCard.current = true;
+          if (purpose === "products") setSel(v);
+          else setPick9(v);
+        };
+        const T = { products: ["Add products to {count} entities", "Add products to 1 entity"], pm: ["Update payment for {count} entities", "Update payment for 1 entity"], addr: ["Update address for {count} entities", "Update address for 1 entity"], remove: ["Remove {count} items", "Remove 1 item"] }[purpose];
+        const title = purpose === "remove" ? "Choose what to remove" : purpose === "pm" ? "Choose entities to update" : purpose === "addr" ? "Choose entities to update" : scope === "new" ? "Choose new entities" : "Choose existing entities";
+        const unit = scope === "lines" ? ["item", "items"] : ["entity", "entities"];
         return /* @__PURE__ */ React.createElement("div", { className: "o3-selectcard" }, /* @__PURE__ */ React.createElement(
           O.SelectableTable,
           {
-            key: m.id + ":" + page + ":" + (live ? cardRev : "x"),
+            key: m.id + ":" + page + ":" + q + ":" + (live ? cardRev : "x"),
             size: cardSize,
-            title: isNew ? "Choose new entities" : "Choose existing entities",
-            subtitle: list.length + " " + plural(list.length, "entity", "entities") + " \xB7 " + ids.length + " selected",
-            columns: [{ field: "entity", title: "Entity" }, { field: "type", title: isNew ? "Type" : "In your order", align: "right" }],
+            title,
+            subtitle: list.length + " " + plural(list.length, unit[0], unit[1]) + " \xB7 " + ids.length + " selected" + (q ? " \xB7 showing \u201C" + c.filter + "\u201D" : ""),
+            columns: [{ field: "entity", title: "Entity" }, { field: colB[0], title: colB[1], align: scope === "existing" ? "right" : void 0 }],
             items,
             selectedIds: ids,
             disabled: !live,
-            onSelectionChange: (v) => {
-              selFromCard.current = true;
-              setSel(v);
-            },
-            actionTextTemplate: "Add products to {count} entities",
-            actionTextSingular: "Add products to 1 entity",
-            actionTextAll: "Add products to all " + list.length + " " + plural(list.length, "entity", "entities"),
-            actionIcon: /* @__PURE__ */ React.createElement(EnterIcon, null),
-            footer: live ? void 0 : "Expired",
-            onAction: (v) => {
-              const chosen = sortIds(v);
-              expireCards("select");
-              askProducts(chosen, "Add products to " + chosen.length + " " + plural(chosen.length, "entity", "entities"), isNew && S.current.mode === "both" ? "existing" : void 0);
+            onSelectionChange: (v) => setPool(Array.from(/* @__PURE__ */ new Set([...pool.filter((id) => !items.some((it) => it.id === id)), ...v]))),
+            actionTextTemplate: T[0],
+            actionTextSingular: T[1],
+            actionTextAll: T[0].replace("{count}", "all " + list.length),
+            actionIcon: purpose === "products" ? /* @__PURE__ */ React.createElement(EnterIcon, null) : void 0,
+            footer: c.done ? "Expired" : void 0,
+            onAction: () => {
+              const chosen = sortIds(ids.length ? ids : pool);
+              if (!chosen.length) return;
+              doSelectAction(c, chosen);
             }
           }
-        ), pages > 1 ? /* @__PURE__ */ React.createElement("div", { className: "o3-pager", "aria-label": "Pages" }, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", disabled: page === 0, onClick: () => setCardPage(m.id, page - 1) }, "Previous"), /* @__PURE__ */ React.createElement(I.B4, null, "Page ", page + 1, " of ", pages), /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", disabled: page >= pages - 1, onClick: () => setCardPage(m.id, page + 1) }, "Next")) : null);
+        ), pages > 1 ? /* @__PURE__ */ React.createElement("div", { className: "o3-pager", "aria-label": "Pages" }, /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", disabled: page === 0 || !live, onClick: () => setCardPage(m.id, page - 1) }, "Previous"), /* @__PURE__ */ React.createElement(I.B4, null, "Page ", page + 1, " of ", pages), /* @__PURE__ */ React.createElement(I.Button, { priority: "tertiary", size: "small", disabled: page >= pages - 1 || !live, onClick: () => setCardPage(m.id, page + 1) }, "Next")) : null);
+      }
+      if (c.kind === "room") {
+        const used = EXISTING.length + extra.length;
+        const left = Math.max(0, CONTRACT - used);
+        return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "Room in your contract", subtitle: "Contract CTR-10482" }, /* @__PURE__ */ React.createElement("div", { className: "o3-stats" }, /* @__PURE__ */ React.createElement("div", { className: "o3-stat" }, /* @__PURE__ */ React.createElement("span", { className: "o3-stat__n" }, CONTRACT), /* @__PURE__ */ React.createElement("span", { className: "o3-stat__l" }, "entities included")), /* @__PURE__ */ React.createElement("div", { className: "o3-stat" }, /* @__PURE__ */ React.createElement("span", { className: "o3-stat__n" }, used), /* @__PURE__ */ React.createElement("span", { className: "o3-stat__l" }, "in use today")), /* @__PURE__ */ React.createElement("div", { className: "o3-stat o3-stat--hi" }, /* @__PURE__ */ React.createElement("span", { className: "o3-stat__n" }, left), /* @__PURE__ */ React.createElement("span", { className: "o3-stat__l" }, "you can still add"))), /* @__PURE__ */ React.createElement(Note, { title: "You can add " + left + " more at no extra entity charge." }, "Any beyond that are billed as extra entity seats."));
       }
       if (c.kind === "proof") {
         const actions = c.cta ? [{ title: c.cta.label, variant: "primary", align: "right", icon: c.cta.sends ? /* @__PURE__ */ React.createElement(EnterIcon, null) : void 0, onClick: c.cta.run }] : void 0;
@@ -3787,16 +4109,12 @@ window.__FlowComponent = Component;</script>
       if (c.kind === "details") return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "Entity details", subtitle: entityRows().length + " entities in this order", actions: [{ title: "Review cart", variant: "primary", align: "right", icon: /* @__PURE__ */ React.createElement(EnterIcon, null), onClick: () => askCart("Review cart") }] }, /* @__PURE__ */ React.createElement(I.Table, { divider: "horizontal", summary: "Entity details" }, /* @__PURE__ */ React.createElement(I.Table.Header, null, /* @__PURE__ */ React.createElement(I.Table.Row, null, /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Entity"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Address"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Payment method"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Status"))), /* @__PURE__ */ React.createElement(I.Table.Body, null, entityRows().map(({ id, e, i }) => /* @__PURE__ */ React.createElement(I.Table.Row, { key: id }, /* @__PURE__ */ React.createElement(I.Table.Cell, null, nameCell(e)), /* @__PURE__ */ React.createElement(I.Table.Cell, null, addrFor(id, i) || "Needed before you place the order"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, pmFor(id, i)), /* @__PURE__ */ React.createElement(I.Table.Cell, null, statusFor(e)))))));
       if (c.kind === "invites") {
         const qs = extra.filter((e) => e.qbo);
-        const actions = qs.length ? [{ title: invites === "sent" ? "Resend invites" : "Send invites", variant: "primary", align: "right", icon: /* @__PURE__ */ React.createElement(EnterIcon, null), onClick: () => {
-          setInvites("sent");
-          sendUser(invites === "sent" ? "Resend the invites" : "Send the invites");
-          reply([{ title: "Sending link invites", steps: qs.slice(0, 3).map((e) => e.name) }], () => ({ text: ["Done. I\u2019ll tell you here when each company accepts."], chips: [chip("Review cart", () => askCart("Review cart"))], footer: true }), "Sending invites");
-        } }] : void 0;
+        const actions = qs.length ? [{ title: invites === "sent" ? "Resend invites" : "Send invites", variant: "primary", align: "right", icon: /* @__PURE__ */ React.createElement(EnterIcon, null), onClick: sendInvitesNow }] : void 0;
         return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "Linking invites", subtitle: qs.length ? qs.length + " QuickBooks Online " + plural(qs.length, "company", "companies") : "No QuickBooks Online companies in this order", actions }, /* @__PURE__ */ React.createElement(Summary, { rows: qs.length ? qs.map((e) => [e.name, invites === "sent" ? "Invite sent \xB7 waiting for approval" : "Not invited yet"]) : [["Status", "Nothing to link"]] }));
       }
       if (c.kind === "cart") {
         const actions = c.done ? void 0 : [{ title: c.sched ? "Schedule order" : "Place order", variant: "primary", align: "right", icon: /* @__PURE__ */ React.createElement(EnterIcon, null), onClick: () => placeOrder(c.sched ? "scheduled" : "placed") }];
-        return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "What\u2019s in your order", subtitle: cartLines + " " + plural(cartLines, "product", "products") + " \xB7 " + cartIds.length + " " + plural(cartIds.length, "entity", "entities"), actions }, /* @__PURE__ */ React.createElement(I.Table, { divider: "horizontal", summary: "What\u2019s in your order" }, /* @__PURE__ */ React.createElement(I.Table.Header, null, /* @__PURE__ */ React.createElement(I.Table.Row, null, /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Entity"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Included products"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Quantity"))), /* @__PURE__ */ React.createElement(I.Table.Body, null, sortIds(cartIds).map((id) => /* @__PURE__ */ React.createElement(I.Table.Row, { key: id }, /* @__PURE__ */ React.createElement(I.Table.Cell, null, nameCell(byId(id))), /* @__PURE__ */ React.createElement(I.Table.Cell, null, cart[id].map((l) => l.name).join(", ")), /* @__PURE__ */ React.createElement(I.Table.Cell, null, cart[id].length))))), /* @__PURE__ */ React.createElement("div", { className: "o3-cardnote" }, /* @__PURE__ */ React.createElement(I.B4, null, "Amounts aren\u2019t available yet. You\u2019ll see your charges, including taxes, credits and prorated amounts, once your order is billed. By placing this order you agree to Intuit\u2019s ", /* @__PURE__ */ React.createElement(I.Link, { href: "#terms", inline: true, size: "B4", onClick: (e) => e.preventDefault() }, "Terms of Service"), " and ", /* @__PURE__ */ React.createElement(I.Link, { href: "#privacy", inline: true, size: "B4", onClick: (e) => e.preventDefault() }, "Privacy Statement"), ".")));
+        return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "What\u2019s in your order", subtitle: cartLines + " " + plural(cartLines, "product", "products") + " \xB7 " + cartIds.length + " " + plural(cartIds.length, "entity", "entities"), actions }, /* @__PURE__ */ React.createElement(Note, { title: "No charges today, and no prices here." }, "You\u2019re placing the order now. Amounts, including taxes, credits and prorated charges, are worked out and billed on your billing date, ", BILLS_ON, "."), /* @__PURE__ */ React.createElement(I.Table, { divider: "horizontal", summary: "What\u2019s in your order" }, /* @__PURE__ */ React.createElement(I.Table.Header, null, /* @__PURE__ */ React.createElement(I.Table.Row, null, /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Entity"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Included products"), /* @__PURE__ */ React.createElement(I.Table.Cell, null, "Quantity"))), /* @__PURE__ */ React.createElement(I.Table.Body, null, sortIds(cartIds).map((id) => /* @__PURE__ */ React.createElement(I.Table.Row, { key: id }, /* @__PURE__ */ React.createElement(I.Table.Cell, null, nameCell(byId(id))), /* @__PURE__ */ React.createElement(I.Table.Cell, null, cart[id].map((l) => l.name).join(", ")), /* @__PURE__ */ React.createElement(I.Table.Cell, null, cart[id].length))))), /* @__PURE__ */ React.createElement("div", { className: "o3-cardnote" }, /* @__PURE__ */ React.createElement(I.B4, null, "Terms: amounts aren\u2019t available yet. You\u2019ll see your charges, including taxes, credits and prorated amounts, once your order is billed. By placing this order you agree to Intuit\u2019s ", /* @__PURE__ */ React.createElement(I.Link, { href: "#terms", inline: true, size: "B4", onClick: (e) => e.preventDefault() }, "Terms of Service"), " and ", /* @__PURE__ */ React.createElement(I.Link, { href: "#privacy", inline: true, size: "B4", onClick: (e) => e.preventDefault() }, "Privacy Statement"), ".")));
       }
       if (c.kind === "done" || c.kind === "saved") {
         const sv = c.kind === "saved";
@@ -3810,7 +4128,7 @@ window.__FlowComponent = Component;</script>
           if (!busy && !widget) fn();
         } }, label);
         const title = placed ? "Your order is placed on " + PLACED_ON : c.closed === "cancel" ? "Schedule cancelled" : c.closed === "edit" ? "Order back in your cart" : "Your order is scheduled";
-        return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title, subtitle: PARENT_LINE, titleIcon: icon, actions }, /* @__PURE__ */ React.createElement(Summary, { rows: placed ? [["In this order", items + " " + plural(items, "product", "products") + " \xB7 " + n + " " + plural(n, "entity", "entities")], ["Order ID", "83184207"], ["Will be billed on", BILLS_ON]] : [["In this order", items + " " + plural(items, "product", "products") + " \xB7 " + n + " " + plural(n, "entity", "entities")], ["Placed when", "Linked entities accept their invites"]] }), c.done && !placed ? null : /* @__PURE__ */ React.createElement("div", { className: "o3-cardlinks" }, placed ? null : lk("Manage linking invites", () => askInvites("Manage linking invites")), lk("View payment details", () => askPayment("View payment details"))));
+        return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title, subtitle: PARENT_LINE, titleIcon: icon, actions }, !placed && !c.closed ? /* @__PURE__ */ React.createElement("div", { className: "o3-next" }, /* @__PURE__ */ React.createElement(Note, { title: "What happens now" }, "We\u2019ll let you know here, and by email, as each company accepts its link invite. Once every company has accepted, we place your order automatically. You don\u2019t need to come back."), /* @__PURE__ */ React.createElement("ol", { className: "o3-steps" }, /* @__PURE__ */ React.createElement("li", { className: "is-done" }, /* @__PURE__ */ React.createElement("span", null, "Link invites sent")), /* @__PURE__ */ React.createElement("li", { className: "is-now" }, /* @__PURE__ */ React.createElement("span", null, "Companies accept their invites"), /* @__PURE__ */ React.createElement("em", null, "Waiting")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("span", null, "We place your order automatically")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("span", null, "You\u2019re billed on ", BILLS_ON)))) : null, /* @__PURE__ */ React.createElement(Summary, { rows: placed ? [["In this order", items + " " + plural(items, "product", "products") + " \xB7 " + n + " " + plural(n, "entity", "entities")], ["Order ID", "83184207"], ["Will be billed on", BILLS_ON]] : [["In this order", items + " " + plural(items, "product", "products") + " \xB7 " + n + " " + plural(n, "entity", "entities")]] }), c.done || !m.latest ? null : /* @__PURE__ */ React.createElement("div", { className: "o3-cardlinks" }, placed ? null : lk("Manage linking invites", () => askInvites("Manage linking invites")), lk("View payment details", () => askPayment("View payment details"))));
       }
       if (c.kind === "savedcart") {
         const sc = savedCart;
@@ -3822,6 +4140,8 @@ window.__FlowComponent = Component;</script>
       if (c.kind === "payment") return /* @__PURE__ */ React.createElement(O.AdaptiveCard, { size: cardSize, title: "Payment details", subtitle: PARENT_LINE }, /* @__PURE__ */ React.createElement(Summary, { rows: [["Payment method", "Visa ending 4242"], ["Billed on", BILLS_ON], ["Billing address", "400 Harbor Way, Oakland, CA 94607"], ["Billing contact", "Priya, billing@harborpoint.com"]] }));
       return null;
     };
+    const latestAsst = [...msgs].reverse().find((x) => x.type === "assistant" && !x.working);
+    const lastCanvas = [...msgs].reverse().find((x) => x.type === "assistant" && !x.working && x.canvasCard);
     const renderMsg = (m) => {
       if (m.type === "user") return /* @__PURE__ */ React.createElement("div", { key: m.id, className: "o3-msg" }, /* @__PURE__ */ React.createElement(O.OutgoingMessage, { size: sz }, m.text));
       if (m.type === "answers") return /* @__PURE__ */ React.createElement("div", { key: m.id, className: "o3-msg" }, /* @__PURE__ */ React.createElement(O.OutgoingAnswers, { size: sz, headline: m.headline, pairs: m.pairs }));
@@ -3833,10 +4153,22 @@ window.__FlowComponent = Component;</script>
           reasoning: /* @__PURE__ */ React.createElement(O.ChainOfThought, { key: m.working ? "w" : "d", size: sz, spinner, streaming: m.working, defaultExpanded: m.working, tasks: m.tasks, planningText: m.planning }),
           footer: !m.working && m.footer ? /* @__PURE__ */ React.createElement(O.ResponseFooter, { feedback: fb[m.id], onFeedback: (v) => setFb({ ...fb, [m.id]: v }), onCopy: () => {
           } }) : null,
-          followUps: !m.working && m.chips ? m.chips.map((c) => /* @__PURE__ */ React.createElement(O.FollowUpPrompt, { key: c.label, label: c.label, onSelect: () => !busy && !widget && c.run() })) : null
+          followUps: (() => {
+            if (m.working || !latestAsst || m.id !== latestAsst.id) return null;
+            const all = [];
+            ctaChips(m).concat(m.chips || []).forEach((c) => {
+              if (!all.some((x) => x.label === c.label)) all.push(c);
+            });
+            return all.length ? all.slice(0, 5).map((c) => /* @__PURE__ */ React.createElement(O.FollowUpPrompt, { key: c.label, label: c.label, onSelect: () => {
+              if (busy) return;
+              if (widget) setWidget(null);
+              c.run();
+            } })) : null;
+          })()
         },
         !m.working && (m.text || []).map((t, i) => /* @__PURE__ */ React.createElement("p", { key: i, className: "o3-p" }, t)),
-        !m.working && m.canvasCard && immersive ? /* @__PURE__ */ React.createElement(
+        !m.working && m.notes ? m.notes.map((n, i) => /* @__PURE__ */ React.createElement(Note, { key: i, title: n.title, tone: n.tone }, n.text)) : null,
+        !m.working && m.canvasCard && immersive && lastCanvas && m.id === lastCanvas.id && cartIds.length > 0 ? /* @__PURE__ */ React.createElement(
           O.CanvasCard,
           {
             size: sz,
@@ -3844,15 +4176,15 @@ window.__FlowComponent = Component;</script>
             subtitle: cartLines ? cartLines + " " + plural(cartLines, "product", "products") + " \xB7 " + cartIds.length + " " + plural(cartIds.length, "entity", "entities") : "Updates as we go",
             icon: /* @__PURE__ */ React.createElement(I.Icon.DocumentText, { "aria-hidden": "true" }),
             isActive: canvasOpen,
-            actionLabel: "Open",
+            actionLabel: "View",
             onAction: () => {
               setCanvasOpen(true);
               setSbOpen(false);
             }
           }
         ) : null,
-        !m.working ? renderCard(m) : null,
-        !m.working && m.cards ? m.cards.map((cd, ci) => /* @__PURE__ */ React.createElement("div", { key: ci, className: "o3-cardgap" }, renderCard({ ...m, card: cd }))) : null
+        !m.working ? renderCard({ ...m, latest: !!latestAsst && m.id === latestAsst.id }) : null,
+        !m.working && m.cards ? m.cards.map((cd, ci) => /* @__PURE__ */ React.createElement("div", { key: ci, className: "o3-cardgap" }, renderCard({ ...m, card: cd, latest: !!latestAsst && m.id === latestAsst.id }))) : null
       ));
     };
     const toggleRow = (k) => setOpenRows((o) => ({ ...o, [k]: !o[k] }));
@@ -3860,7 +4192,7 @@ window.__FlowComponent = Component;</script>
     cartIds.forEach((id) => cart[id].forEach((l) => {
       (byProduct[l.name] = byProduct[l.name] || []).push(id);
     }));
-    const canvas = /* @__PURE__ */ React.createElement(CanvasContainer, { title: "Your order", onClose: () => setCanvasOpen(false) }, /* @__PURE__ */ React.createElement("div", { className: "o3-stepbody" }, order ? /* @__PURE__ */ React.createElement(HeroCard, { order }) : null, (() => {
+    const canvas = /* @__PURE__ */ React.createElement(CanvasContainer, { title: "Your order", onClose: () => setCanvasOpen(false) }, /* @__PURE__ */ React.createElement("div", { className: "o3-stepbody" }, (() => {
       const what = /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "o3-lens" }, /* @__PURE__ */ React.createElement(I.SegmentedButton, { "aria-label": "View order", buttonPosition: "left", buttonInfos: [{ label: "By entity", value: "entity", selected: lens === "entity", onClick: () => setLens("entity") }, { label: "By product", value: "product", selected: lens === "product", onClick: () => setLens("product") }] })), /* @__PURE__ */ React.createElement("section", { "aria-label": "What\u2019s in your order", className: "o3-card" }, /* @__PURE__ */ React.createElement("div", { className: "o3-card__head" }, /* @__PURE__ */ React.createElement("h2", { className: "o3-card__title" }, "What\u2019s in your order")), (lens === "entity" ? sortIds(cartIds).map((id) => ({ key: "e:" + id, e: byId(id), name: byId(id).name, sub: "Included products", list: cart[id].map((l) => l.name), count: String(cart[id].length) })) : Object.keys(byProduct).map((k) => ({ key: "p:" + k, name: k, sub: "Included entities", list: sortIds(byProduct[k]).map((id) => byId(id).name), count: String(byProduct[k].length) }))).map((r) => /* @__PURE__ */ React.createElement("div", { key: r.key, className: "o3-card__block" }, /* @__PURE__ */ React.createElement("div", { className: "o3-card__line" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "o3-card__name" }, r.e ? nameCell(r.e) : r.name), /* @__PURE__ */ React.createElement("button", { type: "button", className: "o3-expand", "aria-expanded": !!openRows[r.key], onClick: () => toggleRow(r.key) }, r.sub, /* @__PURE__ */ React.createElement("svg", { className: "o3-expand__chev" + (openRows[r.key] ? " is-open" : ""), width: "16", height: "16", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("polyline", { points: "6 9 12 15 18 9" })))), /* @__PURE__ */ React.createElement("div", { className: "o3-card__price" }, r.count)), openRows[r.key] ? /* @__PURE__ */ React.createElement("ul", { className: "o3-sublist" }, r.list.map((x) => /* @__PURE__ */ React.createElement("li", { key: x }, x))) : null)), /* @__PURE__ */ React.createElement("div", { className: "o3-card__foot" }, /* @__PURE__ */ React.createElement(I.B4, null, "Amounts aren\u2019t available yet. You\u2019ll see your charges, including taxes, credits and prorated amounts, once your order is billed."))));
       const tbl = (label, heads, rows) => /* @__PURE__ */ React.createElement("section", { "aria-label": label, className: "o3-table" }, /* @__PURE__ */ React.createElement(I.H6, null, label), /* @__PURE__ */ React.createElement(I.Table, { divider: "horizontal", summary: label }, /* @__PURE__ */ React.createElement(I.Table.Header, null, /* @__PURE__ */ React.createElement(I.Table.Row, null, heads.map((h) => /* @__PURE__ */ React.createElement(I.Table.Cell, { key: h }, h)))), /* @__PURE__ */ React.createElement(I.Table.Body, null, rows)));
       if (phase === "done" && order) return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(HeroCard, { order }), what);
@@ -3879,7 +4211,10 @@ window.__FlowComponent = Component;</script>
       later(() => startCompanion("Add entities and products"), 150);
     } };
     return /* @__PURE__ */ React.createElement(I.ThemeProvider, { theme: "intuitenterprisesuite", colorScheme: "light" }, /* @__PURE__ */ React.createElement("div", { className: "o3-root", "data-theme": "intuitenterprisesuite" }, /* @__PURE__ */ React.createElement(ShellHeader, { onAssist: () => setLayout(layout === "home" ? "companion" : "home"), assistOpen: layout !== "home", switcher }), immersive ? /* @__PURE__ */ React.createElement("div", { className: "o3-body o3-body--imm" }, !canvasOpen ? /* @__PURE__ */ React.createElement(ChatSidebar, { onNew: () => {
-    } }) : null, /* @__PURE__ */ React.createElement("section", { className: "omni-shell omni-shell--imm", "aria-label": "Intuit Intelligence" }, /* @__PURE__ */ React.createElement(ImmersiveHeader, { title: "Add entities and products", showToggle: canvasOpen, onToggle: () => setSbOpen(true), onExit: () => {
+    } }) : null, /* @__PURE__ */ React.createElement("section", { className: "omni-shell omni-shell--imm", "aria-label": "Intuit Intelligence" }, /* @__PURE__ */ React.createElement(ImmersiveHeader, { title: "Add entities and products", stage: { start: "Getting started", entities: "Step 1 of 4 \xB7 Add entities", select: "Step 2 of 4 \xB7 Choose products", products: "Step 2 of 4 \xB7 Choose products", details: "Step 3 of 4 \xB7 Review details", cart: "Step 4 of 4 \xB7 Review cart", done: order && order.kind === "placed" ? "Order placed" : "Order scheduled" }[phase], order: cartIds.length ? { open: canvasOpen, toggle: () => {
+      setCanvasOpen(!canvasOpen);
+      setSbOpen(false);
+    } } : null, showToggle: canvasOpen, onToggle: () => setSbOpen(true), onExit: () => {
       setCanvasOpen(false);
       setLayout("companion");
     }, onClose: () => {
@@ -3892,7 +4227,7 @@ window.__FlowComponent = Component;</script>
     }, onAsk: (v) => {
       setLayout("companion");
       later(() => route(v), 120);
-    } })), layout === "companion" ? /* @__PURE__ */ React.createElement("div", { className: "o3-companion" }, /* @__PURE__ */ React.createElement("aside", { className: "omni-shell omni-shell--companion", "aria-label": "Intuit Intelligence" }, /* @__PURE__ */ React.createElement(CompanionHeader, { onExpand: () => openFull(), onClose: () => setLayout("home") }), chatColumn)) : null)));
+    } })), layout === "companion" ? /* @__PURE__ */ React.createElement("div", { className: "o3-companion" }, /* @__PURE__ */ React.createElement("aside", { className: "omni-shell omni-shell--companion", "aria-label": "Intuit Intelligence" }, /* @__PURE__ */ React.createElement(CompanionHeader, { onExpand: () => openFull(), onClose: () => setLayout("home") }), chatColumn)) : null), panel ? panel.kind === "pm" ? /* @__PURE__ */ React.createElement(PmPanel, { names: panel.ids.map((id) => byId(id).name), methods, setMethods, initial: "visa", onCancel: () => setPanel(null), onApply: applyPanel }) : /* @__PURE__ */ React.createElement(AddrPanel, { names: panel.ids.map((id) => byId(id).name), onCancel: () => setPanel(null), onApply: applyPanel }) : null));
   }
   var DISCLAIM = DISCLAIMER;
   function Scenario3() {
@@ -3925,13 +4260,10 @@ window.__FlowComponent = Component;</script>
 
   var SCENARIOS = [
     { id: 'scenario-1', tag: 'Scenario 1', title: 'Companion mode experience',
-      desc: 'Work in the page with Intuit Intelligence open beside it as a companion. You can also switch the chat to full view.',
       props: { step: 'home' } },
-    { id: 'scenario-2', tag: 'Scenario 2', title: 'Order products in two steps',
-      desc: 'Existing entities come first. New entities are added in a separate step.',
+    { id: 'scenario-2', tag: 'Scenario 2', title: 'Companion mode, two-step order',
       props: { step: 'home', variant: 'tables' } },
     { id: 'scenario-3', tag: 'Scenario 3', title: 'Immersive experience',
-      desc: 'A full-page chat walks you through the order, one question at a time, with a view-only canvas.',
       component: 'omni', props: {} }
   ];
 
@@ -3961,12 +4293,17 @@ window.__FlowComponent = Component;</script>
         h('header', { className: 'pt-head' },
           h('p', { className: 'pt-eyebrow' }, 'Intuit Enterprise Suite · Prototype'),
           h('h1', { className: 'pt-title' }, 'Bulk order purchase - IES'),
-          h('p', { className: 'pt-sub' }, 'Your task in every scenario: add new entities, and add products to existing entities.')),
+          h('p', { className: 'pt-sub' }, 'Choose a scenario. The task is the same in each; only the experience changes.')),
         h('div', { className: 'pt-cards' }, SCENARIOS.map(function (sc) {
           return h('section', { className: 'pt-card', key: sc.id, 'aria-label': sc.tag },
             h('p', { className: 'pt-card-tag' }, sc.tag),
             h('h2', { className: 'pt-card-title' }, sc.title),
-            h('p', { className: 'pt-card-desc' }, sc.desc),
+            h('div', { className: 'pt-card-task' },
+              h('p', { className: 'pt-card-tasks-label' }, 'Your task'),
+              h('ol', { className: 'pt-card-steps' },
+                h('li', null, 'Add new entities, and add products to existing entities.'),
+                h('li', null, 'Review the entity details and your cart.'),
+                h('li', null, 'Place the order, or schedule it for placement.'))),
             h('div', { className: 'pt-card-cta' },
               h(Ids.Button, { priority: 'primary', onClick: function () { p.onStart(sc); } }, 'Start ' + sc.tag.toLowerCase())));
         })),
